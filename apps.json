@@ -47,6 +47,22 @@
       ]
     },
     {
+      "id": "com.ora.nahw",
+      "status": "released",
+      "icon": "app-icons/nahw.png",
+      "name": {
+        "ar": "النحو في الجيب",
+        "en": "Pocket Nahw"
+      },
+      "line": {
+        "ar": "النحو والصرف والإملاء",
+        "en": "Arabic grammar and spelling"
+      },
+      "tags": [
+        "no_ads"
+      ]
+    },
+    {
       "id": "com.ora.tajweed",
       "status": "soon",
       "icon": "app-icons/tajweed.png",
@@ -60,22 +76,6 @@
       },
       "tags": [
         "free",
-        "no_ads"
-      ]
-    },
-    {
-      "id": "com.ora.nahw",
-      "status": "released",
-      "icon": "app-icons/nahw.png",
-      "name": {
-        "ar": "النحو في الجيب",
-        "en": "Pocket Nahw"
-      },
-      "line": {
-        "ar": "النحو والصرف والإملاء",
-        "en": "Arabic grammar and spelling"
-      },
-      "tags": [
         "no_ads"
       ]
     }
